@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Kelompok 6</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2><i class="fas fa-users"></i> Kelompok 6</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#team" class="nav-link">Tim</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Kontak</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Body -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Profil Kelompok 6 </h1>
+            <p class="hero-subtitle">Pengembangan Learning Management System Berbasis Moodle</p>
+            <p class="hero-subtitle">"Integrasi Social Learning dan Quick-Notes Moodle untuk Optimalisasi Belajar"</p>
+            </p>
+            <button class="cta-button" onclick="scrollToSection('team')">
+                <i class="fas fa-arrow-down"></i> Lihat Anggota
+            </button>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Anggota Kelompok</h2>
+                <p>Klik pada kartu untuk melihat detail anggota</p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- Rafi -->
+                <div class="team-card" data-name="Rafi Ahmad Fauzan" data-role="NIM: 25050974014" data-email="25050974014@mhs.unesa.ac.id" data-phone="0895-6222-62957">
+                    <div class="card-image">
+                        <img src="Rafi.jpeg" alt="Rafi Ahmad Fauzan" class="member-photo">
+                        <div class="overlay">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Rafi Ahmad Fauzan</h3>
+                        <p class="role">NIM: 25050974014</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rendy -->
+                <div class="team-card" data-name="Rendy Aditya Pratama" data-email="25050974031@mhs.unesa.ac.id" data-phone="0819-1481-5052">
+                    <div class="card-image">
+                        <img src="Rendy.jpeg" alt="Rendy Aditya Pratama" class="member-photo">
+                        <div class="overlay">
+                            
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Rendy Aditya Pratama</h3>
+                        <p class="role">NIM: 25050974031</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Farrel -->
+                <div class="team-card" data-name="Farrel Bintang Prasaya" data-email="25050974032@mhs.unesa.ac.id" data-phone="0896-7881-0240">
+                    <div class="card-image">
+                        <img src="Farrel.jpeg" alt="Farrel Bintang Prasaya" class="member-photo">
+                        <div class="overlay">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Farrel Bintang Prasaya</h3>
+                        <p class="role">NIM: 25050974032</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="teamModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="Member Photo">
+                <div class="modal-info">
+                    <h2 id="modalName"></h2>
+                    <p id="modalRole" class="role"></p>
+                    <p id="modalDesc"></p>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> <span id="modalEmail"></span></p>
+                        <p><i class="fas fa-phone"></i> <span id="modalPhone"></span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kelompok 6</h2>
+                <p>Ada pertanyaan? Jangan ragu untuk menghubungi kami</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>@unesa.ac.id</h3>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>+62 810-1481-5052</h3>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Surabaya, Indonesia</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Kelompok 6 Pengembangan Learning Management System Berbasis Moodle.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
